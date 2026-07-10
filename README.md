@@ -1,5 +1,7 @@
 # Insurance Policy Administration API
 
+[![CI](https://github.com/miguelpavajeau/insurance-policy-api/actions/workflows/ci.yml/badge.svg)](https://github.com/miguelpavajeau/insurance-policy-api/actions/workflows/ci.yml)
+
 A backend REST API that models the **core insurance policy lifecycle** — quote, issue,
 activate, lapse, cancel — built as a production-style Spring Boot service.
 
