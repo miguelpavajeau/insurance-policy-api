@@ -5,7 +5,7 @@
 A backend REST API that models the **core insurance policy lifecycle** — quote, issue,
 activate, lapse, cancel — built as a production-style Spring Boot service.
 
-Author: **Miguel Pavajeau** · [LinkedIn](https://www.linkedin.com/in/miguel-pavajeau)
+Author: **Miguel Pavajeau**
 
 > Built on top of the open-source [spring-boot-boilerplate](https://github.com/Genc/spring-boot-boilerplate)
 > (Apache 2.0) for the auth/security scaffolding, then adapted into an insurance-domain
