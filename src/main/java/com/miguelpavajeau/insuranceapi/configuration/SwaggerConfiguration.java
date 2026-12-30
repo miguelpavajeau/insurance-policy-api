@@ -41,8 +41,6 @@ public class SwaggerConfiguration {
 
 	private String contactUrl;
 
-	private String contactMail;
-
 	@Bean
 	public OpenAPI openAPI() {
 
@@ -69,7 +67,6 @@ public class SwaggerConfiguration {
 		final Contact contact = new Contact();
 		contact.setName(contactName);
 		contact.setUrl(contactUrl);
-		contact.setEmail(contactMail);
 
 		final Info info = new Info();
 		info.setTitle(appName);

@@ -72,8 +72,7 @@ jwt:
 
 swagger:
   contact-name: Miguel Pavajeau
-  contact-mail: mpavajeaur@gmail.com
-  contact-url: https://www.linkedin.com/in/miguel-pavajeau
+  contact-url: https://github.com/miguelpavajeau
   app-name: Insurance Policy Administration API
   app-description: "REST API modelling the core insurance policy lifecycle (quote, issue, activate, lapse, cancel). Built with Spring Boot, Spring Data JPA, Flyway, Spring Security + JWT, PostgreSQL, MapStruct and OpenAPI."
   app-version: 0.1.0
